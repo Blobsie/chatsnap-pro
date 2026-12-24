@@ -1,0 +1,16 @@
+{
+  "name": "chatsnap-pro",
+  "version": "1.0.0",
+  "description": "Zero-dependency browser extension to export AI chats (ChatGPT, Claude, Gemini, DeepSeek, Perplexity) to Markdown, Plain Text, Obsidian, Print PDF/HTML, Code Bundles, and JSON.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/build.js",
+    "verify": "npm test && npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Blobsie",
+  "license": "MIT"
+}

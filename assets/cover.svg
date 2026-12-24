@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="ChatSnap Pro Cover Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <radialGradient id="glowIndigo" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="85%" cy="78%" r="46%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)" />
+  <rect width="1280" height="720" fill="url(#glowIndigo)" />
+  <rect width="1280" height="720" fill="url(#glowEmerald)" />
+
+  <!-- Subtle grid -->
+  <g stroke="#334155" stroke-opacity="0.18" stroke-width="1">
+    <line x1="0" y1="180" x2="1280" y2="180" />
+    <line x1="0" y1="360" x2="1280" y2="360" />
+    <line x1="0" y1="540" x2="1280" y2="540" />
+    <line x1="320" y1="0" x2="320" y2="720" />
+    <line x1="640" y1="0" x2="640" y2="720" />
+    <line x1="960" y1="0" x2="960" y2="720" />
+  </g>
+
+  <!-- Left column -->
+  <g transform="translate(86, 165)">
+    <!-- Logo pill -->
+    <rect x="0" y="0" width="64" height="64" rx="16" fill="url(#accent)" />
+    <rect x="14" y="15" width="36" height="28" rx="7" fill="#f8fafc" />
+    <path d="M29 22 H35 V32 H40 L32 40 L24 32 H29 Z" fill="#10b981" />
+
+    <text x="0" y="138" fill="#f8fafc" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.5">ChatSnap Pro</text>
+    <text x="0" y="196" fill="#94a3b8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="27" font-weight="500">Export AI Chats in 1 Click</text>
+    <text x="0" y="236" fill="#cbd5e1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="21">ChatGPT · Claude · Gemini · DeepSeek · Perplexity</text>
+
+    <!-- Format badges -->
+    <g transform="translate(0, 276)">
+      <rect x="0" y="0" width="132" height="42" rx="21" fill="#1e293b" stroke="#475569" />
+      <text x="66" y="27" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600">Markdown</text>
+
+      <rect x="146" y="0" width="128" height="42" rx="21" fill="#312e81" stroke="#6366f1" />
+      <text x="210" y="27" text-anchor="middle" fill="#c7d2fe" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600">Obsidian</text>
+
+      <rect x="288" y="0" width="128" height="42" rx="21" fill="#064e3b" stroke="#10b981" />
+      <text x="352" y="27" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600">Print PDF</text>
+
+      <rect x="430" y="0" width="124" height="42" rx="21" fill="#1e293b" stroke="#475569" />
+      <text x="492" y="27" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600">JSON/Code</text>
+    </g>
+
+    <text x="0" y="378" fill="#34d399" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="600">✓ 100% Local Processing  ·  Zero Tracking  ·  $9 Pro Lifetime</text>
+  </g>
+
+  <!-- Right column UI mockup -->
+  <g transform="translate(740, 128)">
+    <rect x="0" y="0" width="454" height="464" rx="20" fill="#1e293b" stroke="#334155" stroke-width="2" />
+    <rect x="0" y="0" width="454" height="54" rx="20" fill="#0f172a" />
+    <rect x="0" y="34" width="454" height="20" fill="#0f172a" />
+    <circle cx="28" cy="27" r="6" fill="#ef4444" />
+    <circle cx="50" cy="27" r="6" fill="#f59e0b" />
+    <circle cx="72" cy="27" r="6" fill="#10b981" />
+    <text x="227" y="32" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="14">export-2026-12-24.md</text>
+
+    <!-- Frontmatter snippet -->
+    <g transform="translate(28, 78)" font-family="ui-monospace, Menlo, monospace" font-size="14">
+      <text x="0" y="0" fill="#64748b">---</text>
+      <text x="0" y="24" fill="#818cf8">title: <tspan fill="#e2e8f0">"Auth Middleware Fix"</tspan></text>
+      <text x="0" y="48" fill="#818cf8">platform: <tspan fill="#34d399">"Claude"</tspan></text>
+      <text x="0" y="72" fill="#818cf8">tags: <tspan fill="#e2e8f0">[ai-chat, claude]</tspan></text>
+      <text x="0" y="96" fill="#64748b">---</text>
+    </g>
+
+    <!-- Callout card -->
+    <rect x="28" y="200" width="398" height="72" rx="10" fill="#0f172a" stroke="#4f46e5" stroke-width="1.5" />
+    <text x="46" y="227" fill="#a5b4fc" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">YOU</text>
+    <text x="46" y="253" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Refactor JWT refresh with retry backoff...</text>
+
+    <!-- Code output card -->
+    <rect x="28" y="290" width="398" height="146" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1.5" />
+    <rect x="28" y="290" width="398" height="28" rx="10" fill="#172033" />
+    <rect x="28" y="308" width="398" height="10" fill="#172033" />
+    <text x="44" y="309" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">TYPESCRIPT</text>
+    <g transform="translate(44, 344)" font-family="ui-monospace, Menlo, monospace" font-size="13">
+      <text x="0" y="0" fill="#c084fc">export async function <tspan fill="#60a5fa">refreshToken</tspan>() {</text>
+      <text x="16" y="24" fill="#94a3b8">const res = await fetch('/api/auth');</text>
+      <text x="16" y="48" fill="#34d399">return res.json();</text>
+      <text x="0" y="72" fill="#c084fc">}</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChatSnap Pro</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="ChatSnap Pro" class="logo" />
+      <div>
+        <div class="title">ChatSnap Pro</div>
+        <div class="subtitle" id="status-subtitle">Scanning active tab...</div>
+      </div>
+    </div>
+    <span class="tier-badge" id="tier-badge">FREE</span>
+  </header>
+
+  <section class="card summary-card" id="summary-card">
+    <div class="summary-top">
+      <span class="platform-pill" id="platform-pill">—</span>
+      <span class="stats" id="stats-text">0 turns · 0 code blocks</span>
+    </div>
+    <div class="chat-title" id="chat-title">Open any AI chat tab to export</div>
+  </section>
+
+  <div class="notice hidden" id="notice-box"></div>
+
+  <section class="section">
+    <div class="section-label">Free Exports</div>
+    <div class="btn-grid">
+      <button class="btn btn-primary" data-export="md" id="btn-md">Download .md</button>
+      <button class="btn btn-secondary" data-export="copy-md" id="btn-copy">Copy Markdown</button>
+      <button class="btn btn-secondary btn-span" data-export="txt" id="btn-txt">Plain Text (.txt)</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <span class="section-label">Pro Exports</span>
+      <label class="toggle">
+        <input type="checkbox" id="assistant-only" />
+        <span>Assistant only</span>
+      </label>
+    </div>
+    <div class="btn-grid">
+      <button class="btn btn-pro" data-export="obsidian" data-pro="true">
+        <span>Obsidian Note</span><span class="pro-tag">PRO</span>
+      </button>
+      <button class="btn btn-pro" data-export="html" data-pro="true">
+        <span>Print / PDF</span><span class="pro-tag">PRO</span>
+      </button>
+      <button class="btn btn-pro" data-export="code" data-pro="true">
+        <span>Code Bundle</span><span class="pro-tag">PRO</span>
+      </button>
+      <button class="btn btn-pro" data-export="json" data-pro="true">
+        <span>JSON Data</span><span class="pro-tag">PRO</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="card license-card" id="license-card">
+    <div class="license-head">
+      <span id="license-title">Unlock Pro — $9 one-time</span>
+      <a id="buy-link" href="https://blobsie.gumroad.com/l/chatsnap-pro" target="_blank" rel="noopener noreferrer">Get Key →</a>
+    </div>
+    <div class="license-row" id="license-form">
+      <input type="text" id="license-input" placeholder="Paste Gumroad license key..." autocomplete="off" />
+      <button class="btn btn-accent" id="btn-activate">Activate</button>
+    </div>
+    <div class="license-active hidden" id="license-active">
+      <span id="license-info">Pro active</span>
+      <button class="link-btn" id="btn-deactivate">Remove key</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>100% local · Zero tracking</span>
+    <a id="privacy-link" href="https://blobsie.github.io/chatsnap-pro/privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a>
+  </footer>
+
+  <script src="lib/core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — ChatSnap Pro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">CS</span>
+        <span>ChatSnap Pro</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="https://github.com/Blobsie/chatsnap-pro" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="prose">
+    <h1>Privacy Policy</h1>
+    <p><strong>Last updated:</strong> December 24, 2026</p>
+
+    <h2>1. Local-First Processing</h2>
+    <p>
+      ChatSnap Pro processes every conversation <strong>100% locally inside your browser</strong>.
+      It only reads the currently active tab when you click the extension icon and trigger an export.
+      Your chat messages, prompts, code blocks, and exported files are never uploaded to any external server.
+    </p>
+
+    <h2>2. Data Collection &amp; Tracking</h2>
+    <p>
+      ChatSnap Pro collects <strong>zero analytics, zero telemetry, zero cookies, and zero browsing history</strong>.
+      It does not run background tracking scripts or inject ads.
+    </p>
+
+    <h2>3. Optional Pro License Verification</h2>
+    <p>
+      If you voluntarily purchase a Pro license key and click <strong>Activate</strong>, the extension sends only your license key and product ID to Gumroad's official API (<code>https://api.gumroad.com/v2/licenses/verify</code>) to verify purchase validity.
+      The verified status is stored locally using your browser's extension storage API (<code>chrome.storage.local</code> / <code>browser.storage.local</code>).
+    </p>
+
+    <h2>4. Permissions Explained</h2>
+    <ul>
+      <li><strong>activeTab</strong> &amp; <strong>scripting</strong>: Used solely to extract the conversation from the tab you actively open ChatSnap Pro on.</li>
+      <li><strong>storage</strong>: Stores your local Pro license activation status on your device.</li>
+      <li><strong>https://api.gumroad.com/*</strong>: Used solely when you click Activate to validate a Gumroad license key.</li>
+    </ul>
+
+    <h2>5. Contact</h2>
+    <p>
+      Questions or privacy requests can be opened at
+      <a href="https://github.com/Blobsie/chatsnap-pro/issues" target="_blank" rel="noopener noreferrer">github.com/Blobsie/chatsnap-pro/issues</a>.
+    </p>
+  </main>
+</body>
+</html>

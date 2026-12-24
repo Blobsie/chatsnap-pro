@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChatSnap Pro — Export AI Chats to Markdown, Obsidian & PDF</title>
+  <meta name="description" content="Zero-tracking browser extension to export ChatGPT, Claude, Gemini, DeepSeek & Perplexity conversations into clean Markdown, Obsidian notes, Print PDF/HTML, Code Bundles & JSON." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">CS</span>
+        <span>ChatSnap Pro</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#demo">Live Demo</a>
+        <a href="#pricing">Pricing</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="btn btn-sm btn-primary" href="https://blobsie.gumroad.com/l/chatsnap-pro" target="_blank" rel="noopener noreferrer">Get Pro ($9)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow">100% Local · Zero Tracking · Edge, Firefox & Chrome</span>
+        <h1>Export AI chats into clean Markdown, Obsidian &amp; PDF in one click.</h1>
+        <p class="lead">
+          Turn long ChatGPT, Claude, Gemini, DeepSeek, and Perplexity threads into spotless notes, print-ready PDFs, code compendiums, or structured JSON — without sending a single message to any server.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/Blobsie/chatsnap-pro/releases" target="_blank" rel="noopener noreferrer">Download Free Extension</a>
+          <a class="btn btn-secondary" href="#demo">Try Live Converter ↓</a>
+        </div>
+        <p class="tiny-note">No account required. No subscription. Pay once ($9) for Pro via Gumroad license key.</p>
+      </div>
+      <div class="hero-visual">
+        <img src="cover.svg" alt="ChatSnap Pro exporting AI chats to Markdown, Obsidian, and PDF" />
+      </div>
+    </section>
+
+    <section id="demo" class="section container">
+      <div class="section-header">
+        <h2>Interactive Converter Demo</h2>
+        <p>Paste any <code>You:</code> / <code>Assistant:</code> transcript below and preview every ChatSnap Pro export format right in your browser.</p>
+      </div>
+      <div class="demo-grid">
+        <div class="panel">
+          <div class="panel-head">
+            <label for="demo-input">Input Transcript</label>
+            <button id="load-sample" class="btn btn-xs btn-secondary" type="button">Load Sample Chat</button>
+          </div>
+          <input id="demo-title" class="input" type="text" value="JWT Refresh Retry Pattern" placeholder="Conversation title" />
+          <textarea id="demo-input" class="textarea" rows="13" placeholder="You: ...&#10;Assistant: ..."></textarea>
+          <div class="demo-controls">
+            <label class="checkbox-label">
+              <input type="checkbox" id="demo-assistant-only" />
+              Assistant only
+            </label>
+            <div class="format-tabs" role="tablist">
+              <button class="tab active" data-fmt="md" type="button">Markdown</button>
+              <button class="tab" data-fmt="obsidian" type="button">Obsidian</button>
+              <button class="tab" data-fmt="code" type="button">Code Bundle</button>
+              <button class="tab" data-fmt="json" type="button">JSON</button>
+              <button class="tab" data-fmt="html" type="button">Print HTML</button>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-head">
+            <span id="demo-output-label">Preview — Markdown</span>
+            <div class="panel-actions">
+              <button id="demo-copy" class="btn btn-xs btn-secondary" type="button">Copy</button>
+              <button id="demo-download" class="btn btn-xs btn-primary" type="button">Download</button>
+            </div>
+          </div>
+          <pre id="demo-output" class="output"></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section container">
+      <div class="section-header">
+        <h2>Simple One-Time Pricing</h2>
+        <p>Use the core exporter free forever. Upgrade once if you need knowledge-base, code, or PDF workflows.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Free</h3>
+          <div class="price">$0</div>
+          <ul>
+            <li>ChatGPT, Claude, Gemini, DeepSeek &amp; Perplexity</li>
+            <li>Clean Markdown (.md) download &amp; clipboard copy</li>
+            <li>Plain Text (.txt) export</li>
+            <li>Preserves fenced code blocks &amp; tables</li>
+            <li>100% local processing</li>
+          </ul>
+          <a class="btn btn-secondary btn-block" href="https://github.com/Blobsie/chatsnap-pro" target="_blank" rel="noopener noreferrer">Get Source / Extension</a>
+        </div>
+        <div class="price-card featured">
+          <div class="popular">LIFETIME PRO</div>
+          <h3>ChatSnap Pro</h3>
+          <div class="price">$9 <span class="per">one-time</span></div>
+          <ul>
+            <li>Everything in Free</li>
+            <li>Obsidian Note export (YAML frontmatter + callouts)</li>
+            <li>Print-ready HTML / Save as PDF layout</li>
+            <li>Code-Only Bundle with table of contents</li>
+            <li>Structured JSON (<code>chatsnap.conversation.v1</code>)</li>
+            <li>Assistant-Only filter across all exports</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="https://blobsie.gumroad.com/l/chatsnap-pro" target="_blank" rel="noopener noreferrer">Buy Pro Key on Gumroad →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>ChatSnap Pro — Local-first browser extension</span>
+      <span>
+        <a href="privacy.html">Privacy Policy</a> ·
+        <a href="https://github.com/Blobsie/chatsnap-pro" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
