@@ -335,6 +335,7 @@ function main() {
   const assetsDir = path.join(ROOT, 'assets');
   ensureDir(assetsDir);
   fs.writeFileSync(path.join(assetsDir, 'icon128.png'), generateIconPng(128));
+  fs.writeFileSync(path.join(assetsDir, 'logo-300x300.png'), generateIconPng(300));
 
   console.log('BUILD_OK:');
   for (const name of fs.readdirSync(DIST_DIR).sort()) {

@@ -10,16 +10,12 @@ Mọi file `.zip`, trang giới thiệu, Privacy Policy và ảnh bìa đã đư
    - **Name:** `ChatSnap Pro — Lifetime License`
    - **Price:** `$9` (one-time)
    - **URL slug:** `chatsnap-pro` (để khớp `https://blobsie.gumroad.com/l/chatsnap-pro`)
-   - **Cover:** tải lên `assets/cover.svg` (hoặc chụp màn hình phần Hero của trang demo)
+   - **Cover:** tải lên `assets/cover.jpg` (ảnh raster 16:9 chuẩn Gumroad)
 3. Sang tab **Content**:
    - Bấm **Insert → License key** (bật sinh key tự động cho người mua).
    - Copy **Product ID** hiển thị ngay trong khung License key.
    - Đính kèm file `dist/chatsnap-pro-gumroad-bundle.zip`.
-4. Dán `Product ID` vừa copy vào `src/core/config.js` dòng `GUMROAD_PRODUCT_ID: '...'`, rồi chạy lại trong thư mục `C:\Users\SonTrung\Downloads\chatsnap-pro`:
-   ```powershell
-   npm.cmd run build
-   ```
-   *(Bước này để extension tự nhận đúng mã sản phẩm Gumroad của bạn khi kiểm tra key thật.)*
+4. **Nhanh nhất:** dán thẳng `Product ID` vừa copy vào khung chat này — mình sẽ tự điền vào `src/core/config.js`, rebuild lại cả 3 file `.zip` và cập nhật GitHub Release cho bạn. *(Hoặc tự dán vào `GUMROAD_PRODUCT_ID` rồi chạy `npm.cmd run build`.)*
 
 ---
 
@@ -27,6 +23,8 @@ Mọi file `.zip`, trang giới thiệu, Privacy Policy và ảnh bìa đã đư
 1. Vào https://partner.microsoft.com/dashboard/microsoftedge/overview → đăng ký tài khoản Developer cá nhân (miễn phí).
 2. Bấm **Create new extension** → tải lên `dist/chatsnap-pro-edge-chrome.zip` (bản mới build sau Bước 1).
 3. Copy-paste thông tin:
+   - **Store Logo (300×300 PNG):** `assets/logo-300x300.png`
+   - **Promotional / Cover Image (16:9):** `assets/cover.jpg`
    - **Summary:** `Export ChatGPT, Claude, Gemini, DeepSeek & Perplexity chats to clean Markdown, Obsidian notes, Print PDF/HTML, Code Bundles & JSON. 100% local.`
    - **Privacy Policy URL:** `https://blobsie.github.io/chatsnap-pro/privacy.html`
    - **Website:** `https://blobsie.github.io/chatsnap-pro/`

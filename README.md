@@ -1,6 +1,6 @@
 # ChatSnap Pro
 
-![ChatSnap Pro Cover](assets/cover.svg)
+![ChatSnap Pro Cover](assets/cover.jpg)
 
 **100% local, zero-tracking browser extension** that exports **ChatGPT, Claude, Gemini, DeepSeek, and Perplexity** conversations into clean Markdown, Plain Text, Obsidian notes, print-ready PDF/HTML, Code-Only Bundles, and structured JSON.
 
